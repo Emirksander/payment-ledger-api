@@ -20,3 +20,30 @@ With Java 25 and Maven installed, run `mvn test`. The health endpoint test runs 
 
 Spring Boot serves HTTP requests. PostgreSQL stores data and Flyway applies versioned migrations on startup.
 The first migration creates the users table. Account and transfer features are planned for later weeks.
+
+## Status
+
+In development. The Week 1 foundation is in progress, and account and transfer features are not implemented yet.
+
+## Planned features
+
+- Accounts
+- Transfers between accounts
+- Double-entry ledger entries for each transfer
+- Idempotency keys so repeated transfer requests do not create duplicate entries
+
+## Tech stack
+
+- Java 25 (as currently configured in `pom.xml`)
+- Spring Boot 3
+- PostgreSQL
+- Docker
+
+## Roadmap
+
+- Week 1: Project foundation, health endpoint, database setup, and migrations
+- Week 2: Account model and account endpoints
+- Week 3: Transfers between accounts
+- Week 4: Double-entry ledger entries and balance checks
+- Week 5: Idempotency, validation, and error handling
+- Week 6: Tests, CI, and documentation polish
